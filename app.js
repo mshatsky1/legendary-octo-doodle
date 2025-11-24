@@ -181,4 +181,5 @@ if (storedFilter) {
 }
 setActiveFilterButton();
 loadTodos();
+todoInput.focus();
 
