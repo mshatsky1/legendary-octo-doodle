@@ -1,6 +1,20 @@
 // Todo App JavaScript
 let todos = [];
 
+// Load todos from localStorage
+function loadTodos() {
+    const stored = localStorage.getItem('todos');
+    if (stored) {
+        todos = JSON.parse(stored);
+        displayTodos();
+    }
+}
+
+// Save todos to localStorage
+function saveTodos() {
+    localStorage.setItem('todos', JSON.stringify(todos));
+}
+
 const todoForm = document.getElementById('todo-form');
 const todoInput = document.getElementById('todo-input');
 const todoList = document.getElementById('todo-list');
@@ -17,6 +31,7 @@ function addTodo(text) {
 
 function deleteTodo(id) {
     todos = todos.filter(todo => todo.id !== id);
+    saveTodos();
     displayTodos();
 }
 
@@ -38,7 +53,11 @@ todoForm.addEventListener('submit', (e) => {
     if (text) {
         addTodo(text);
         todoInput.value = '';
+        saveTodos();
         displayTodos();
     }
 });
+
+// Load todos on page load
+loadTodos();
 
