@@ -22,6 +22,7 @@ const todoList = document.getElementById('todo-list');
 const todoCount = document.getElementById('todo-count');
 const completedCount = document.getElementById('completed-count');
 const emptyState = document.getElementById('empty-state');
+const filterButtons = document.querySelectorAll('.filter-button');
 
 function addTodo(text) {
     const todo = {
@@ -50,7 +51,16 @@ function toggleComplete(id) {
 
 function filterTodos(filter) {
     currentFilter = filter;
+    setActiveFilterButton();
     displayTodos();
+}
+
+function setActiveFilterButton() {
+    filterButtons.forEach(button => {
+        const isActive = button.dataset.filter === currentFilter;
+        button.classList.toggle('active', isActive);
+        button.setAttribute('aria-pressed', isActive);
+    });
 }
 
 function getFilteredTodos() {
@@ -150,5 +160,6 @@ function clearCompleted() {
 }
 
 // Load todos on page load
+setActiveFilterButton();
 loadTodos();
 
