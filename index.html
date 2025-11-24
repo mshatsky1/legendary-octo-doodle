@@ -27,7 +27,10 @@
         <div id="completed-count">Completed: 0</div>
         <p id="empty-state" hidden>You are all caught up! Add your first todo above.</p>
         <ul id="todo-list"></ul>
-        <button id="clear-completed" onclick="clearCompleted()">Clear Completed</button>
+        <div class="bulk-actions">
+            <button id="clear-completed" onclick="clearCompleted()">Clear Completed</button>
+            <button id="clear-all" onclick="clearAllTodos()">Clear All</button>
+        </div>
         <footer>
             <p>Double-click a todo to edit. Use Ctrl/Cmd + K to jump to the input.</p>
         </footer>
