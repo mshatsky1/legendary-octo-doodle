@@ -20,9 +20,9 @@
             <button type="submit">Add</button>
         </form>
         <div id="filters">
-            <button class="filter-button" onclick="filterTodos('all')">All</button>
-            <button class="filter-button" onclick="filterTodos('active')">Active</button>
-            <button class="filter-button" onclick="filterTodos('completed')">Completed</button>
+            <button class="filter-button" data-filter="all" onclick="filterTodos('all')">All</button>
+            <button class="filter-button" data-filter="active" onclick="filterTodos('active')">Active</button>
+            <button class="filter-button" data-filter="completed" onclick="filterTodos('completed')">Completed</button>
         </div>
         <div id="completed-count">Completed: 0</div>
         <p id="empty-state" hidden>You are all caught up! Add your first todo above.</p>
