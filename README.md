@@ -2,3 +2,18 @@
 
 A simple todo application built with vanilla JavaScript.
 
+## Features
+
+- Add, edit, and delete todos
+- Mark todos as complete/incomplete
+- Filter todos (all, active, completed)
+- Clear completed todos
+- Local storage persistence
+- Keyboard shortcuts (Ctrl/Cmd+K to focus input)
+- Responsive design
+- Todo counter
+
+## Usage
+
+Simply open `index.html` in your web browser.
+
