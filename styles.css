@@ -101,6 +101,13 @@ h1 {
     background-color: #e0e0e0;
 }
 
+#completed-count {
+    text-align: center;
+    color: #555;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
 #todo-list {
     list-style: none;
     margin-bottom: 20px;
