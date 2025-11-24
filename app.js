@@ -20,6 +20,7 @@ const todoForm = document.getElementById('todo-form');
 const todoInput = document.getElementById('todo-input');
 const todoList = document.getElementById('todo-list');
 const todoCount = document.getElementById('todo-count');
+const completedCount = document.getElementById('completed-count');
 const emptyState = document.getElementById('empty-state');
 
 function addTodo(text) {
@@ -100,6 +101,8 @@ function updateTodoCount() {
     const activeCount = todos.filter(t => !t.completed).length;
     const totalCount = todos.length;
     todoCount.textContent = `${activeCount} of ${totalCount} todos`;
+    const completedTotal = totalCount - activeCount;
+    completedCount.textContent = `Completed: ${completedTotal}`;
 }
 
 function displayTodos() {
