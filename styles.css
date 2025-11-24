@@ -156,3 +156,11 @@ h1 {
     background-color: #e68900;
 }
 
+footer {
+    margin-top: 20px;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
