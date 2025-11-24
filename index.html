@@ -13,6 +13,11 @@
             <input type="text" id="todo-input" placeholder="Add a new todo..." required>
             <button type="submit">Add</button>
         </form>
+        <div id="filters">
+            <button onclick="filterTodos('all')">All</button>
+            <button onclick="filterTodos('active')">Active</button>
+            <button onclick="filterTodos('completed')">Completed</button>
+        </div>
         <ul id="todo-list"></ul>
     </div>
     <script src="app.js"></script>

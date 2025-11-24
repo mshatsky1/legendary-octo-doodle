@@ -1,5 +1,6 @@
 // Todo App JavaScript
 let todos = [];
+let currentFilter = 'all';
 
 // Load todos from localStorage
 function loadTodos() {
@@ -44,9 +45,24 @@ function toggleComplete(id) {
     }
 }
 
+function filterTodos(filter) {
+    currentFilter = filter;
+    displayTodos();
+}
+
+function getFilteredTodos() {
+    if (currentFilter === 'active') {
+        return todos.filter(todo => !todo.completed);
+    } else if (currentFilter === 'completed') {
+        return todos.filter(todo => todo.completed);
+    }
+    return todos;
+}
+
 function displayTodos() {
     todoList.innerHTML = '';
-    todos.forEach(todo => {
+    const filtered = getFilteredTodos();
+    filtered.forEach(todo => {
         const li = document.createElement('li');
         li.className = todo.completed ? 'completed' : '';
         li.innerHTML = `
