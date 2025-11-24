@@ -19,6 +19,7 @@ function saveTodos() {
 const todoForm = document.getElementById('todo-form');
 const todoInput = document.getElementById('todo-input');
 const todoList = document.getElementById('todo-list');
+const todoCount = document.getElementById('todo-count');
 
 function addTodo(text) {
     const todo = {
@@ -94,6 +95,12 @@ function editTodo(id) {
     });
 }
 
+function updateTodoCount() {
+    const activeCount = todos.filter(t => !t.completed).length;
+    const totalCount = todos.length;
+    todoCount.textContent = `${activeCount} of ${totalCount} todos`;
+}
+
 function displayTodos() {
     todoList.innerHTML = '';
     const filtered = getFilteredTodos();
@@ -107,6 +114,7 @@ function displayTodos() {
         `;
         todoList.appendChild(li);
     });
+    updateTodoCount();
 }
 
 todoForm.addEventListener('submit', (e) => {
