@@ -106,6 +106,16 @@ h1 {
     margin-bottom: 20px;
 }
 
+#empty-state {
+    text-align: center;
+    color: #888;
+    padding: 30px 10px;
+    border: 2px dashed #ddd;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    background-color: #fff;
+}
+
 #todo-list li {
     display: flex;
     align-items: center;
