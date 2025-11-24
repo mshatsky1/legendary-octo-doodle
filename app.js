@@ -15,11 +15,19 @@ function addTodo(text) {
     return todo;
 }
 
+function deleteTodo(id) {
+    todos = todos.filter(todo => todo.id !== id);
+    displayTodos();
+}
+
 function displayTodos() {
     todoList.innerHTML = '';
     todos.forEach(todo => {
         const li = document.createElement('li');
-        li.textContent = todo.text;
+        li.innerHTML = `
+            <span>${todo.text}</span>
+            <button onclick="deleteTodo(${todo.id})">Delete</button>
+        `;
         todoList.appendChild(li);
     });
 }
