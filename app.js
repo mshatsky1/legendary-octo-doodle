@@ -120,6 +120,16 @@ todoForm.addEventListener('submit', (e) => {
     }
 });
 
+// Keyboard shortcuts
+document.addEventListener('keydown', (e) => {
+    if (e.ctrlKey || e.metaKey) {
+        if (e.key === 'k') {
+            e.preventDefault();
+            todoInput.focus();
+        }
+    }
+});
+
 function clearCompleted() {
     todos = todos.filter(todo => !todo.completed);
     saveTodos();
