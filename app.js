@@ -1,6 +1,7 @@
 // Todo App JavaScript
 let todos = [];
 let currentFilter = 'all';
+const FILTER_STORAGE_KEY = 'todo-filter';
 
 // Load todos from localStorage
 function loadTodos() {
@@ -51,6 +52,7 @@ function toggleComplete(id) {
 
 function filterTodos(filter) {
     currentFilter = filter;
+    localStorage.setItem(FILTER_STORAGE_KEY, currentFilter);
     setActiveFilterButton();
     displayTodos();
 }
@@ -160,6 +162,10 @@ function clearCompleted() {
 }
 
 // Load todos on page load
+const storedFilter = localStorage.getItem(FILTER_STORAGE_KEY);
+if (storedFilter) {
+    currentFilter = storedFilter;
+}
 setActiveFilterButton();
 loadTodos();
 
