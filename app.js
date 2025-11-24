@@ -85,6 +85,12 @@ todoForm.addEventListener('submit', (e) => {
     }
 });
 
+function clearCompleted() {
+    todos = todos.filter(todo => !todo.completed);
+    saveTodos();
+    displayTodos();
+}
+
 // Load todos on page load
 loadTodos();
 
