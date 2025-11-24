@@ -35,11 +35,22 @@ function deleteTodo(id) {
     displayTodos();
 }
 
+function toggleComplete(id) {
+    const todo = todos.find(t => t.id === id);
+    if (todo) {
+        todo.completed = !todo.completed;
+        saveTodos();
+        displayTodos();
+    }
+}
+
 function displayTodos() {
     todoList.innerHTML = '';
     todos.forEach(todo => {
         const li = document.createElement('li');
+        li.className = todo.completed ? 'completed' : '';
         li.innerHTML = `
+            <input type="checkbox" ${todo.completed ? 'checked' : ''} onchange="toggleComplete(${todo.id})">
             <span>${todo.text}</span>
             <button onclick="deleteTodo(${todo.id})">Delete</button>
         `;
