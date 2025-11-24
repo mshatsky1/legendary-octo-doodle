@@ -81,6 +81,12 @@ h1 {
     border: 1px solid #ddd;
     border-radius: 4px;
     margin-bottom: 8px;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+#todo-list li:hover {
+    transform: translateX(5px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
 #todo-list li.completed span {
