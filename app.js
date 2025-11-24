@@ -161,6 +161,19 @@ function clearCompleted() {
     displayTodos();
 }
 
+function clearAllTodos() {
+    if (todos.length === 0) {
+        return;
+    }
+    const confirmed = confirm('Clear all todos?');
+    if (!confirmed) {
+        return;
+    }
+    todos = [];
+    saveTodos();
+    displayTodos();
+}
+
 // Load todos on page load
 const storedFilter = localStorage.getItem(FILTER_STORAGE_KEY);
 if (storedFilter) {
