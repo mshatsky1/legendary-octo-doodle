@@ -59,6 +59,41 @@ function getFilteredTodos() {
     return todos;
 }
 
+function editTodo(id) {
+    const todo = todos.find(t => t.id === id);
+    if (!todo) return;
+    
+    const li = event.target.closest('li');
+    const span = li.querySelector('span');
+    const currentText = span.textContent;
+    
+    const input = document.createElement('input');
+    input.type = 'text';
+    input.value = currentText;
+    input.className = 'edit-input';
+    
+    span.replaceWith(input);
+    input.focus();
+    
+    const saveEdit = () => {
+        const newText = input.value.trim();
+        if (newText) {
+            todo.text = newText;
+            saveTodos();
+            displayTodos();
+        } else {
+            displayTodos();
+        }
+    };
+    
+    input.addEventListener('blur', saveEdit);
+    input.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') {
+            saveEdit();
+        }
+    });
+}
+
 function displayTodos() {
     todoList.innerHTML = '';
     const filtered = getFilteredTodos();
@@ -67,7 +102,7 @@ function displayTodos() {
         li.className = todo.completed ? 'completed' : '';
         li.innerHTML = `
             <input type="checkbox" ${todo.completed ? 'checked' : ''} onchange="toggleComplete(${todo.id})">
-            <span>${todo.text}</span>
+            <span ondblclick="editTodo(${todo.id})">${todo.text}</span>
             <button onclick="deleteTodo(${todo.id})">Delete</button>
         `;
         todoList.appendChild(li);
