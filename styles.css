@@ -101,6 +101,12 @@ h1 {
     background-color: #e0e0e0;
 }
 
+.filter-button.active {
+    background-color: #4CAF50;
+    color: white;
+    border-color: #4CAF50;
+}
+
 #completed-count {
     text-align: center;
     color: #555;
