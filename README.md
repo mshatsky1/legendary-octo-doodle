@@ -17,3 +17,7 @@ A simple todo application built with vanilla JavaScript.
 
 Simply open `index.html` in your web browser.
 
+## Browser Support
+
+Works in all modern browsers that support ES6 and localStorage.
+
