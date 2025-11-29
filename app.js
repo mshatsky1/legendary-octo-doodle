@@ -81,6 +81,7 @@ function getFilteredTodos() {
     return todos;
 }
 
+// Enable inline editing of a todo item
 function editTodo(id) {
     const todo = todos.find(t => t.id === id);
     if (!todo) return;
