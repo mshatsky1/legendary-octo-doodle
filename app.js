@@ -144,6 +144,7 @@ function displayTodos() {
     emptyState.hidden = filtered.length !== 0;
 }
 
+// Handle form submission to add new todos
 todoForm.addEventListener('submit', (e) => {
     e.preventDefault();
     const text = todoInput.value.trim();
