@@ -45,6 +45,7 @@ function deleteTodo(id) {
     displayTodos();
 }
 
+// Toggle the completed status of a todo
 function toggleComplete(id) {
     const todo = todos.find(t => t.id === id);
     if (todo) {
