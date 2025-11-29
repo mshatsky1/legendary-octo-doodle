@@ -1,4 +1,5 @@
 // Todo App JavaScript
+// Main application state and functionality
 let todos = [];
 let currentFilter = 'all';
 const FILTER_STORAGE_KEY = 'todo-filter';
