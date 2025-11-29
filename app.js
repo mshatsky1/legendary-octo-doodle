@@ -117,6 +117,7 @@ function editTodo(id) {
     });
 }
 
+// Update the displayed todo count statistics
 function updateTodoCount() {
     const activeCount = todos.filter(t => !t.completed).length;
     const totalCount = todos.length;
