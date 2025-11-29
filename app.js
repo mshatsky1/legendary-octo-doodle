@@ -27,6 +27,7 @@ const completedCount = document.getElementById('completed-count');
 const emptyState = document.getElementById('empty-state');
 const filterButtons = document.querySelectorAll('.filter-button');
 
+// Add a new todo item to the list
 function addTodo(text) {
     const todo = {
         id: Date.now(),
