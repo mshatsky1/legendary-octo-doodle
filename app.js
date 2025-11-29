@@ -55,6 +55,7 @@ function toggleComplete(id) {
     }
 }
 
+// Filter todos by status (all, active, completed)
 function filterTodos(filter) {
     currentFilter = filter;
     localStorage.setItem(FILTER_STORAGE_KEY, currentFilter);
