@@ -146,7 +146,7 @@ todoForm.addEventListener('submit', (e) => {
     }
 });
 
-// Keyboard shortcuts
+// Keyboard shortcuts - Ctrl/Cmd+K to focus input
 document.addEventListener('keydown', (e) => {
     if (e.ctrlKey || e.metaKey) {
         if (e.key === 'k') {
