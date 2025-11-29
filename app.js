@@ -4,7 +4,7 @@ let todos = [];
 let currentFilter = 'all';
 const FILTER_STORAGE_KEY = 'todo-filter';
 
-// Load todos from localStorage
+// Load todos from localStorage on page load
 function loadTodos() {
     const stored = localStorage.getItem('todos');
     if (stored) {
