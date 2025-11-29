@@ -175,7 +175,7 @@ function clearAllTodos() {
     displayTodos();
 }
 
-// Load todos on page load
+// Initialize app: load saved filter and todos on page load
 const storedFilter = localStorage.getItem(FILTER_STORAGE_KEY);
 if (storedFilter) {
     currentFilter = storedFilter;
