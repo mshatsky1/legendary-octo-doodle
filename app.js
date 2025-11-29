@@ -126,6 +126,7 @@ function updateTodoCount() {
     completedCount.textContent = `Completed: ${completedTotal}`;
 }
 
+// Render todos to the DOM based on current filter
 function displayTodos() {
     todoList.innerHTML = '';
     const filtered = getFilteredTodos();
