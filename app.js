@@ -71,6 +71,7 @@ function setActiveFilterButton() {
     });
 }
 
+// Get todos based on current filter setting
 function getFilteredTodos() {
     if (currentFilter === 'active') {
         return todos.filter(todo => !todo.completed);
