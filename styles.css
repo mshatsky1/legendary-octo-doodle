@@ -11,6 +11,7 @@ body {
     line-height: 1.6;
 }
 
+/* Main container */
 .container {
     max-width: 600px;
     margin: 50px auto;
