@@ -166,6 +166,7 @@ document.addEventListener('keydown', (e) => {
     }
 });
 
+// Remove all completed todos from the list
 function clearCompleted() {
     todos = todos.filter(todo => !todo.completed);
     saveTodos();
