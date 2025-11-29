@@ -38,6 +38,7 @@ function addTodo(text) {
     return todo;
 }
 
+// Remove a todo item by ID
 function deleteTodo(id) {
     todos = todos.filter(todo => todo.id !== id);
     saveTodos();
