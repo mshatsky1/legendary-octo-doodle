@@ -116,6 +116,9 @@ function editTodo(id) {
         if (e.key === 'Enter') {
             saveEdit();
         }
+        if (e.key === 'Escape') {
+            displayTodos(); // Cancel edit on Escape
+        }
     });
 }
 
