@@ -172,6 +172,7 @@ h1 {
     background-color: #da190b;
 }
 
+/* Bulk action buttons container */
 .bulk-actions {
     display: flex;
     gap: 10px;
