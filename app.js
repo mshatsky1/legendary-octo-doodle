@@ -63,6 +63,7 @@ function filterTodos(filter) {
     displayTodos();
 }
 
+// Update the visual state of filter buttons
 function setActiveFilterButton() {
     filterButtons.forEach(button => {
         const isActive = button.dataset.filter === currentFilter;
