@@ -120,6 +120,7 @@ h1 {
     font-size: 14px;
 }
 
+/* Todo list container */
 #todo-list {
     list-style: none;
     margin-bottom: 20px;
