@@ -59,6 +59,7 @@ h1 {
     font-size: 16px;
 }
 
+/* Todo form styles */
 #todo-form {
     display: flex;
     gap: 10px;
