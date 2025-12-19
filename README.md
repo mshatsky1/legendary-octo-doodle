@@ -21,3 +21,10 @@ Simply open `index.html` in your web browser.
 
 Works in all modern browsers that support ES6 and localStorage.
 
+## Technologies Used
+
+- Vanilla JavaScript (ES6+)
+- HTML5
+- CSS3
+- LocalStorage API
+
