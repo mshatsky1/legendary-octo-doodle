@@ -174,6 +174,7 @@ function clearCompleted() {
     displayTodos();
 }
 
+// Remove all todos after user confirmation
 function clearAllTodos() {
     if (todos.length === 0) {
         return;
