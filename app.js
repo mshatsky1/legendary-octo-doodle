@@ -126,7 +126,7 @@ function editTodo(id) {
 function updateTodoCount() {
     const activeCount = todos.filter(t => !t.completed).length;
     const totalCount = todos.length;
-    todoCount.textContent = `${activeCount} of ${totalCount} todos`;
+    todoCount.textContent = totalCount === 0 ? 'No todos' : `${activeCount} of ${totalCount} todos`;
     const completedTotal = totalCount - activeCount;
     completedCount.textContent = `Completed: ${completedTotal}`;
 }
