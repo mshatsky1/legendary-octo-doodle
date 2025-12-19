@@ -19,7 +19,7 @@
             <input type="text" id="todo-input" placeholder="Add a new todo..." aria-label="Todo description" autocomplete="off" required>
             <button type="submit" aria-label="Add todo">Add</button>
         </form>
-        <div id="filters">
+        <div id="filters" role="group" aria-label="Filter todos">
             <button class="filter-button" data-filter="all" onclick="filterTodos('all')">All</button>
             <button class="filter-button" data-filter="active" onclick="filterTodos('active')">Active</button>
             <button class="filter-button" data-filter="completed" onclick="filterTodos('completed')">Completed</button>
