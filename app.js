@@ -6,10 +6,15 @@ const FILTER_STORAGE_KEY = 'todo-filter'; // localStorage key for filter prefere
 
 // Load todos from localStorage on page load
 function loadTodos() {
-    const stored = localStorage.getItem('todos');
-    if (stored) {
-        todos = JSON.parse(stored);
-        displayTodos();
+    try {
+        const stored = localStorage.getItem('todos');
+        if (stored) {
+            todos = JSON.parse(stored);
+            displayTodos();
+        }
+    } catch (error) {
+        console.error('Error loading todos:', error);
+        todos = [];
     }
 }
 
