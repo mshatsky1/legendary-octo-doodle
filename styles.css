@@ -18,6 +18,7 @@ body {
     padding: 20px;
 }
 
+/* Responsive styles for mobile devices */
 @media (max-width: 768px) {
     .container {
         margin: 20px auto;
