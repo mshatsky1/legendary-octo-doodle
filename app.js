@@ -99,6 +99,7 @@ function editTodo(id) {
     span.replaceWith(input);
     input.focus();
     
+    // Save edited text or revert if empty
     const saveEdit = () => {
         const newText = input.value.trim();
         if (newText) {
