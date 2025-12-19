@@ -73,6 +73,11 @@ h1 {
     border: 1px solid #ddd;
     border-radius: 4px;
     font-size: 16px;
+    outline: none;
+}
+
+#todo-input:focus {
+    border-color: #4CAF50;
 }
 
 #todo-form button {
