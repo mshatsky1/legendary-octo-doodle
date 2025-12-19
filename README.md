@@ -28,3 +28,7 @@ Works in all modern browsers that support ES6 and localStorage.
 - CSS3
 - LocalStorage API
 
+## License
+
+This project is open source and available for personal use.
+
