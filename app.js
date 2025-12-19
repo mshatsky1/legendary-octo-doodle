@@ -30,7 +30,7 @@ const filterButtons = document.querySelectorAll('.filter-button');
 // Add a new todo item to the list
 function addTodo(text) {
     const todo = {
-        id: Date.now(),
+        id: Date.now(), // Use timestamp as unique ID
         text: text,
         completed: false
     };
