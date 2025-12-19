@@ -20,7 +20,11 @@ function loadTodos() {
 
 // Save todos to localStorage
 function saveTodos() {
-    localStorage.setItem('todos', JSON.stringify(todos));
+    try {
+        localStorage.setItem('todos', JSON.stringify(todos));
+    } catch (error) {
+        console.error('Error saving todos:', error);
+    }
 }
 
 // DOM element references
