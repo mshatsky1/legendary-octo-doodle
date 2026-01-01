@@ -32,3 +32,5 @@ Works in all modern browsers that support ES6 and localStorage.
 
 This project is open source and available for personal use.
 
+
+<!-- Update 1 -->
