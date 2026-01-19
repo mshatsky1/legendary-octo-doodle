@@ -177,3 +177,8 @@ This project is open source and available for personal use.
 
 Latest improvements and optimizations.
 
+
+## Update 2
+
+Latest improvements and optimizations.
+
